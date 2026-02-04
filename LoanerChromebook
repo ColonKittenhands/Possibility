@@ -1,0 +1,62 @@
+{
+  "name": "LoanerChromebook",
+  "type": "object",
+  "properties": {
+    "serial_number": {
+      "type": "string",
+      "description": "Chromebook serial number"
+    },
+    "asset_tag": {
+      "type": "string",
+      "description": "Asset tag number"
+    },
+    "brand": {
+      "type": "string",
+      "enum": [
+        "acer",
+        "hp",
+        "lenovo",
+        "dell",
+        "silver_acer"
+      ],
+      "default": "acer",
+      "description": "Chromebook brand"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "available",
+        "checked_out",
+        "maintenance"
+      ],
+      "default": "available",
+      "description": "Current status"
+    },
+    "checked_out_to": {
+      "type": "string",
+      "description": "Name of person who has the Chromebook"
+    },
+    "checked_out_email": {
+      "type": "string",
+      "description": "Email of person who has the Chromebook"
+    },
+    "checked_out_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "When it was checked out"
+    },
+    "expected_return_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Expected return date"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Additional notes"
+    }
+  },
+  "required": [
+    "serial_number",
+    "brand"
+  ]
+}
